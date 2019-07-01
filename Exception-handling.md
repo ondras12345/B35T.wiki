@@ -1,0 +1,1 @@
+The only exceptions that are handled by the library itself are exceptions that occur inside the thread (because they can't be handled anywhere else). Everything else **must be handled by your code** that imports the library (in my case the `B35T_reader.py` testing CLI interface).
