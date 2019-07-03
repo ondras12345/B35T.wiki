@@ -1,4 +1,4 @@
-The multimeter uses serial at 9600 baud.
+The multimeter uses serial at 9600 baud. It periodically (cca 0.5 s) sends messages containg the measured value, units and mode.
 
 A captured message looks like this (see [How to capture raw data](https://github.com/ondras12345/B35T/wiki/How-to-capture-raw-data)):
 ```
