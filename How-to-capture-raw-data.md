@@ -13,11 +13,4 @@ You can use many different tools to accomplish this, but I chose **PuTTY** for t
 1. After you are done recording, close the putty window
 1. Open the file with a HEX editor to see all the data the multimeter sent (it would't make sense in text mode because it contains non-printable characters. You can use [PSPad editor](http://www.pspad.com/en/) - it's free and offers both text and HEX editor)
 
-A captured message looks like this:
-```
-HEX: 2B 32 37 34 36 20 34 31 00 40 80 1B 0D 0A
-Text: +2746 41\0@\x80\x1B\r\n
-```
 See [Communication protocol](https://github.com/ondras12345/B35T/wiki/Communication-protocol) for info about decoding the message.
-
-**Note:** The first few messages after initial zeros and multimeter identification (`B35T_V1` in my case) don't seem to make sense, so the library just skips them (`_ser_sync()` function).
