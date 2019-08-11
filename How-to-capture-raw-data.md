@@ -11,6 +11,6 @@ You can use many different tools to accomplish this, but I chose **PuTTY** for t
 1. Fill in the _Serial line_ and _Speed_ TextBoxes (eg. COM19; 9600 baud) (see [How to connect](https://github.com/ondras12345/B35T/wiki/How-to-connect))
 1. Click the _Open_ button. The information is now being recorded to the log file you chose
 1. After you are done recording, close the putty window
-1. Open the file with a HEX editor to see all the data the multimeter sent (it would't make sense in text mode because it contains non-printable characters. You can use [PSPad editor](http://www.pspad.com/en/) - it's free and offers both text and HEX editor)
+1. Open the file with a HEX editor to see all the data the multimeter sent (it would't make sense in text mode because it contains non-printable characters. You can use [PSPad editor](http://www.pspad.com/en/) - it's free and offers both text and HEX editor). On linux, you can try `xxd`, which also works with `vim`.
 
 See [Communication protocol](https://github.com/ondras12345/B35T/wiki/Communication-protocol) for info about decoding the message.
